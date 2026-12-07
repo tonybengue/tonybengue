@@ -23,13 +23,19 @@ I'm a software and web developer based in Limoges, France. I enjoy building appl
 
 - **Development:** web applications, backend services and software.
 - **Interests:** Linux, open source, automation and low-level programming.
-- **Learning:** React, Node.js, Python and C.
+- **Learning & exploration:** Rust, C, x86 assembly and operating system development.
+- **Current interests:** Astro, modern JavaScript, lightweight applications and self-hosting.
 - **Experiments:** web scraping, including an eBay scraper.
 - **Beyond code:** philosophy and Stoicism.
 
 ## Tech stack
 
 ### Frontend
+
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white)
+![Alpine.js](https://img.shields.io/badge/Alpine.js-087E8B?style=flat-square&logo=alpinedotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-222222?style=flat-square&logo=threedotjs&logoColor=white)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
@@ -42,6 +48,11 @@ I'm a software and web developer based in Limoges, France. I enjoy building appl
 
 ### Backend & databases
 
+![Fastify](https://img.shields.io/badge/Fastify-333333?style=flat-square&logo=fastify&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle_ORM-475569?style=flat-square&logo=drizzle&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-404040?style=flat-square&logo=express&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -51,6 +62,10 @@ I'm a software and web developer based in Limoges, France. I enjoy building appl
 
 ### Software & systems
 
+![Rust](https://img.shields.io/badge/Rust-A84123?style=flat-square&logo=rust&logoColor=white)
+![x86 Assembly](https://img.shields.io/badge/x86_Assembly-475569?style=flat-square)
+![NASM](https://img.shields.io/badge/NASM-475569?style=flat-square)
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
@@ -58,6 +73,17 @@ I'm a software and web developer based in Limoges, France. I enjoy building appl
 ![C sharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
 
 ### Tools & environment
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
+![WSL](https://img.shields.io/badge/WSL-475569?style=flat-square)
+![PowerShell](https://img.shields.io/badge/PowerShell-326CE5?style=flat-square)
+![tmux](https://img.shields.io/badge/tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+![QEMU](https://img.shields.io/badge/QEMU-D76D00?style=flat-square&logo=qemu&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
@@ -79,12 +105,13 @@ I'm a software and web developer based in Limoges, France. I enjoy building appl
 
 <div align="center">
 
-<a href="https://github.com/tonybengue">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tonybengue&amp;show_icons=true&amp;count_private=false&amp;theme=transparent&amp;hide_border=true" alt="Tony's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tonybengue&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Most used languages" />
-</a>
+[View my contribution history and GitHub activity](https://github.com/tonybengue?tab=overview)
+
+[Browse my public repositories](https://github.com/tonybengue?tab=repositories)
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tonybengue/tonybengue/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tonybengue/tonybengue/output/github-contribution-grid-snake.svg" />
   <img src="https://raw.githubusercontent.com/tonybengue/tonybengue/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
 </picture>
 
