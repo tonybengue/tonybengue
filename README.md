@@ -1,126 +1,101 @@
-[website]: https://tonybengue.fr/
-[youtube]: https://www.youtube.com/channel/UCCRzsEHSMQzzsjSWUO7YOyQ?view_as=subscriber
-[twitter]: https://twitter.com/tonybengue
-[instagram]: https://tonybengue.fr/
-[linkedin]: https://www.linkedin.com/in/tony-bengue/
-[webdevplaylist]: #
+<div align="center">
 
-# Hi there 👋, I'm Tony - aka [Eisenheim][website], a 🇫🇷 human developer, based in Limoges
-<!-- - 👯 I’m looking to collaborate on ... -->
-<!-- - 🤔 I’m looking for help with ... -->
-- 🔭 I’m currently working on an Ebay Scraper
-- 🌱 I'm perfecting also my skills in learning React, NodeJS, Python, C language and many others
-- 💬 Ask me about what to do you want
-- 📫 How to reach me: Where do you want on my social links
-- 😄 Pronouns: Toto
-- ⚡ Fun fact: Thinker/Stoïc
+# Hi, I'm Tony Bengué 👋
 
-## About me 
-I'm a software development engineer. I like to work with Laravel, NodeJS and Python. I love Linux Kernel based OSs such as Ubuntu and Arch Linux.
-I'm open-source development enthusiast.  
-You can access to my [website][website] if you want 😉
+**Software & Web Developer · Open-source enthusiast**
 
-### Connect with me:
-<!--[<img align="left" alt="codeSTACkr.com" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />][website]-->
-<!-- [<img align="left" alt="codeSTACkr.com" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube] -->
-<!-- [<img align="left" alt="codeSTACkr.com" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter] -->
-<!-- [<img align="left" alt="codeSTACkr.com" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin] -->
-<!--[<img align="left" alt="codeSTACkr.com" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]-->
+📍 Limoges, France 🇫🇷 · Also known as **Eisenheim**
 
-<!--[![Website](https://img.shields.io/website?label=tonybengue.fr&style=for-the-badge&url=https%3A%2F%2Fcodestackr.com)](https://www.tonybengue.fr)-->
-<!--[![Twitter Follow](https://img.shields.io/twitter/follow/tonybengue?color=1DA1F2&logo=twitter&style=for-the-badge)](https://twitter.com/intent/follow?original_referer=https%3A%2F%2Fgithub.com%tonybengue&screen_name=tonybengue)-->
-[![Github profile](https://img.shields.io/github/followers/tonybengue?label=Follow&style=social)](https://github.com/tonybengue)
-[![Twitter](https://img.shields.io/twitter/follow/tonybengue.svg?style=social&label=@tonybengue)](https://twitter.com/tonybengue)
-[![Linkedin](https://img.shields.io/badge/-Tony%20Bengu%C3%A9-blue?style=flat-square&logo=linkedin&logoColor=white&link=https://www.linkedin.com/in/tony-bengue/)](https://www.linkedin.com/in/tony-bengue/)
-[![Mail](https://img.shields.io/badge/-tonybengue@hotmail.fr-gray?style=flat-square&logo=gmail&logoColor=red&link=)](mailto:tonybengue@hotmail.fr)
+[![Portfolio](https://img.shields.io/badge/Portfolio-tonybengue.fr-2563eb?style=flat-square)](https://tonybengue.fr/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tony_Bengué-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tony-bengue/)
+[![YouTube](https://img.shields.io/badge/YouTube-Channel-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCCRzsEHSMQzzsjSWUO7YOyQ)
+[![Email](https://img.shields.io/badge/Email-Contact-64748b?style=flat-square)](mailto:tonybengue@hotmail.fr)
+[![GitHub](https://img.shields.io/github/followers/tonybengue?label=Follow&style=flat-square&logo=github)](https://github.com/tonybengue)
+[![X](https://img.shields.io/badge/X-@tonybengue-111827?style=flat-square)](https://twitter.com/tonybengue)
 
-## Languages and Tools
-### Languages
-#### Front-end
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<br clear="left"/>
+</div>
 
-#### Back-end
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/php/php.png" />  
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />  
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<br clear="left"/>
+---
 
-#### Software
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" />  
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/c/c.png" />  
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/lua/lua.png" />
-<br clear="left"/>
+## About me
 
-#### Others
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png" />
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/csharp/csharp.png" />
-<br clear="left"/>
-<br>
+I'm a software and web developer based in Limoges, France. I enjoy building applications, exploring how computers work and experimenting with new technologies.
 
-### Frameworks
-#### Front-end
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-<br clear="left"/>
+- **Development:** web applications, backend services and software.
+- **Interests:** Linux, open source, automation and low-level programming.
+- **Learning:** React, Node.js, Python and C.
+- **Experiments:** web scraping, including an eBay scraper.
+- **Beyond code:** philosophy and Stoicism.
 
-#### Back-end
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/symfony/symfony.png" />
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/laravel/laravel.png" />
-<br clear="left"/>
-<br>
+## Tech stack
 
-### Libraries
-#### Front-end
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png" />
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/tailwind/tailwind.png" />
-<br clear="left"/>
+### Frontend
 
-#### Back-end
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/express/express.png" />
-<br clear="left"/>
-<br>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
 
-### Tools
-#### Front-end
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" />
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sass/sass.png" />
-<br clear="left"/>
+### Backend & databases
 
-#### General
-<img align="left" width="26px" src="https://github.githubassets.com/images/modules/logos_page/Octocat.png" />
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/vim/vim.png" />
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
-<img align="left" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png" />
-<br clear="left"/>
-<br>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404040?style=flat-square&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-333333?style=flat-square&logo=symfony&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-## 📺 Latest Youtube Videos
+### Software & systems
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square)
+![C sharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+
+### Tools & environment
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+![Vim](https://img.shields.io/badge/Vim-019733?style=flat-square&logo=vim&logoColor=white)
+![Terminal](https://img.shields.io/badge/Terminal-475569?style=flat-square&logo=gnubash&logoColor=white)
+
+## Latest YouTube videos
+
 <!-- YOUTUBE:START -->
 - [Cmatrix, yes but cmatrix | lolcat is soooooooo better on Linux](https://www.youtube.com/watch?v=m6dJCbII3XU)
 - [Scraping de données provenant de Ebay avec Python avec export en fichier CSV](https://www.youtube.com/watch?v=JEq49MCab0M)
 <!-- YOUTUBE:END -->
 
-<!-- ### 📕 Latest Blog Posts -->
-<!-- BLOG-POST-LIST:END -->
-<!-- BLOG-POST-LIST:END -->
-
-## Stats about me
-<!-- https://github.com/anuraghazra/github-readme-stats#demo -->
-<!-- themes : dark, radical, merko, gruvbox, tokyonight, onedark, cobalt, synthwave, highcontrast, dracula -->
-![Tony's general stats](https://github-readme-stats.vercel.app/api?username=tonybengue&show_icons=true&count_private=false&theme=radical)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tonybengue)](https://github.com/tonybengue)
-
-<p align="center">
-  <i>Let's connect and chat! Open to anything under the sun.</i>
-</p>
-
-<img src="https://raw.githubusercontent.com/jayehernandez/jayehernandez/dcd7447c179f5a1131590b6ccba2223e879ab655/readme/bottom.svg" alt="bottom">
+## GitHub activity
 
 <div align="center">
 
-![Snake animation](https://github.com/tonybengue/tonybengue/blob/output/github-contribution-grid-snake.svg)
+<a href="https://github.com/tonybengue">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tonybengue&amp;show_icons=true&amp;count_private=false&amp;theme=transparent&amp;hide_border=true" alt="Tony's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tonybengue&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Most used languages" />
+</a>
+
+<picture>
+  <img src="https://raw.githubusercontent.com/tonybengue/tonybengue/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+*Always curious. Always learning.*
+
+[Explore my repositories](https://github.com/tonybengue?tab=repositories) · [Visit my portfolio](https://tonybengue.fr/)
 
 </div>
